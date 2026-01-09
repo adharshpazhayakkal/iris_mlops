@@ -1,0 +1,6 @@
+artifacts:
+ root: artifacts
+ model_dir: artifacts/models
+ preprocessor_dir: artifacts/preprocessors
+ reports_dir: artifacts/reports
+

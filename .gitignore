@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Artifacts (generated files)
+artifacts/
+
+# OS
+.DS_Store
+Thumbs.db
